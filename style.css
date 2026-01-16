@@ -1,0 +1,148 @@
+/* Reset & base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #faf8f3; /* nền sáng be */
+  color: #3e2723; /* chữ nâu đậm */
+}
+
+/* Header */
+header {
+  background-color: #6d4c41; /* nâu tối */
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.top-header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.top-header p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Hero sections (có box) */
+.hero {
+  background-color: #fff;
+  padding: 40px 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  border-left: 8px solid #ff6f00; /* màu nhấn cam */
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #ef6c00;
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Menu table (có box) */
+.container-fluid {
+  max-width: 900px;
+  margin: 40px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.container-fluid h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #6d4c41;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #ffe0b2;
+  color: #3e2723;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.appointment-form h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #6d4c41;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+.contact-section {
+  max-width: 600px;
+  margin: 60px auto; 
+  padding: 20px;
+  background-color: #fff3e0;
+  border-left: 6px solid #ff6f00;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-section h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ef6c00;
+}
+
+.contact-section p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+footer {
+  background-color: #6d4c41;
+  color: #fff;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  flex-direction: column; 
+  padding: 20px;
+  width: 100%;           
+  font-size: 14px;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+}
